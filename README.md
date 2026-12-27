@@ -14,3 +14,5 @@ first-order thermal response.
 | Thermal time constant | 116.67 s |
 | Steady-state temperature | 191.67°C |
 | Maximum absolute error | 0.0265°C | 
+
+Selected a maximum heater power of 125 W based on a calculated requirement of 116.73 W to reach 150°C within 60 seconds under increased convection, providing approximately 7% power margin.
